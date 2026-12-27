@@ -1,6 +1,7 @@
 package com.deliveriq.tms;
 
 import com.deliveriq.timeline.TimelineService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.Map;
@@ -22,6 +23,7 @@ public class TmsWriteBackService {
     private final TimelineService timelineService;
     private final Transport transport;
 
+    @Autowired
     public TmsWriteBackService(TmsClient tmsClient, TimelineService timelineService) {
         this.timelineService = timelineService;
         this.transport = new Transport() {
