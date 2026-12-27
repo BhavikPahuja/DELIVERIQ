@@ -1,0 +1,46 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Raw / sensitive data (never commit customer PII)
+data/raw/
+data/pilot/
+*.zip
+*.csv
+!scripts/data-profiling/sample_schema.csv
+
+# Java / Maven / Gradle
+apps/backend/target/
+apps/backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+apps/ai-agent/.coverage
+htmlcov/
+
+# Node / Frontend
+apps/frontend/node_modules/
+apps/frontend/dist/
+apps/frontend/coverage/
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
